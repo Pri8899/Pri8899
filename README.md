@@ -46,6 +46,8 @@
 pri8899@workstation:~$ whoami
 {
   "name": "Partho Paul",
+  "full_name": "Partho Prithom Paul Sujoy",
+  "handle": "Pri8899",
   "education": "Undergraduate CSE Student",
   "institution": "Ahsanullah University of Science and Technology",
   "location": "Dhaka, Bangladesh",
