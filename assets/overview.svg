@@ -41,7 +41,7 @@
   <!-- Header -->
   <g transform="translate(40, 50)">
     <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Problem Solved by platform</text>
-    <text x="920" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8b949e">167 total</text>
+    <text x="920" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8b949e">168 total</text>
   </g>
 
   <!-- Platform Progress Bars -->
@@ -53,14 +53,14 @@
       <rect x="150" y="0" width="730" height="10" rx="5" fill="#3b82f6">
         <animate attributeName="width" from="0" to="730" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
       </rect>
-      <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">145</text>
+      <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">146</text>
     </g>
     <!-- LeetCode -->
     <g transform="translate(40, 134)">
       <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#c9d1d9">LeetCode</text>
       <rect x="150" y="0" width="730" height="10" rx="5" fill="#161b22" />
-      <rect x="150" y="0" width="81" height="10" rx="5" fill="#f59e0b">
-        <animate attributeName="width" from="0" to="81" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
+      <rect x="150" y="0" width="80" height="10" rx="5" fill="#f59e0b">
+        <animate attributeName="width" from="0" to="80" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1" />
       </rect>
       <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">16</text>
     </g>
@@ -94,7 +94,7 @@
     <g transform="translate(0, 10)">
       <rect width="920" height="10" rx="5" fill="#161b22" />
       <g clip-path="url(#cf-bar-clip)">
-        <rect x="0" y="0" width="6" height="10" fill="#ef4444" /><rect x="6" y="0" width="476" height="10" fill="#3b82f6" /><rect x="482" y="0" width="146" height="10" fill="#10b981" /><rect x="628" y="0" width="209" height="10" fill="#f59e0b" /><rect x="837" y="0" width="83" height="10" fill="#8b5cf6" />
+        <rect x="0" y="0" width="6" height="10" fill="#ef4444" /><rect x="6" y="0" width="473" height="10" fill="#3b82f6" /><rect x="479" y="0" width="145" height="10" fill="#10b981" /><rect x="624" y="0" width="208" height="10" fill="#f59e0b" /><rect x="832" y="0" width="88" height="10" fill="#8b5cf6" />
       </g>
     </g>
     <g transform="translate(0, 34)">
@@ -117,7 +117,7 @@
       </g>
       <g transform="translate(736, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#8b5cf6" />
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Others: <tspan font-weight="700" fill="#ffffff">13</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Others: <tspan font-weight="700" fill="#ffffff">14</tspan></text>
       </g>
     </g>
   </g>
