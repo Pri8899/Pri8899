@@ -17,25 +17,25 @@
 
 <!-- CodeSync Pro Unified Telemetry Card (Directly Synchronized with CP) -->
 <a href="https://github.com/Pri8899/CP">
-  <img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/codesync-stats.svg" alt="CodeSync Pro Dynamic Stats Card" width="520" />
+  <img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/codesync-stats.svg" alt="CodeSync Pro Dynamic Stats Card" width="520" />
 </a>
 
 <br/><br/>
 
 <!-- Multi-Platform Solved Overview (Directly Synchronized with CP) -->
 <a href="https://github.com/Pri8899/CP">
-  <img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/overview.svg" alt="Problems Solved Overview" width="920" />
+  <img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/overview.svg" alt="Problems Solved Overview" width="920" />
 </a>
 
 <br/><br/>
 
 <!-- Standardized Glowing Platform Profile Badges (Directly Synchronized with CP) -->
 <p align="center">
-  <a href="https://codeforces.com/profile/Pri8899"><img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/codeforces.svg" alt="Codeforces Profile" width="150" /></a>
-  <a href="https://leetcode.com/u/Pri8899/"><img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/leetcode.svg" alt="LeetCode Profile" width="150" /></a>
-  <a href="https://atcoder.jp"><img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/atcoder.svg" alt="AtCoder Profile" width="150" /></a>
-  <a href="https://cses.fi/user/513345"><img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/cses.svg" alt="CSES Profile" width="150" /></a>
-  <a href="https://toph.co/u/Pri8899"><img src="https://raw.githubusercontent.com/Pri8899/CP/1c8203f53794c178bf66df268d8b551e5b25a02d/assets/toph.svg" alt="Toph Profile" width="150" /></a>
+  <a href="https://codeforces.com/profile/Pri8899"><img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/codeforces.svg" alt="Codeforces Profile" width="150" /></a>
+  <a href="https://leetcode.com/u/Pri8899/"><img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/leetcode.svg" alt="LeetCode Profile" width="150" /></a>
+  <a href="https://atcoder.jp"><img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/atcoder.svg" alt="AtCoder Profile" width="150" /></a>
+  <a href="https://cses.fi/user/513345"><img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/cses.svg" alt="CSES Profile" width="150" /></a>
+  <a href="https://toph.co/u/Pri8899"><img src="https://raw.githubusercontent.com/Pri8899/CP/626754ac6711ffa8e836061b49d838a42eed79e6/assets/toph.svg" alt="Toph Profile" width="150" /></a>
 </p>
 
 </div>
