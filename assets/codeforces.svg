@@ -34,7 +34,7 @@
   <line x1="36" y1="173" x2="164" y2="173" stroke="#2c2f36" stroke-opacity="0.7" />
 
   <!-- Solved Count & Label -->
-  <text x="100" y="209" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#f3f4f6">153</text>
+  <text x="100" y="209" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#f3f4f6">154</text>
   <text x="100" y="228" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#a1a1aa">SOLUTIONS</text>
 
   <!-- Bottom Pill -->

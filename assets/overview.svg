@@ -20,7 +20,7 @@
   <!-- Header -->
   <g transform="translate(40, 50)">
     <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f3f4f6">Problem Solved by platform</text>
-    <text x="920" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#a1a1aa">175 total</text>
+    <text x="920" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#a1a1aa">176 total</text>
   </g>
 
   <!-- Platform Progress Bars -->
@@ -30,7 +30,7 @@
       <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f3f4f6">Codeforces</text>
       <rect x="150" y="0" width="730" height="10" rx="5" fill="#252629" />
       <rect x="150" y="0" width="730" height="10" rx="5" fill="#3b82f6"></rect>
-      <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">153</text>
+      <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">154</text>
     </g>
     <!-- LeetCode -->
     <g transform="translate(40, 134)">
@@ -50,7 +50,7 @@
     <g transform="translate(40, 206)">
       <text x="0" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f3f4f6">CSES</text>
       <rect x="150" y="0" width="730" height="10" rx="5" fill="#252629" />
-      <rect x="150" y="0" width="29" height="10" rx="5" fill="#10b981"></rect>
+      <rect x="150" y="0" width="28" height="10" rx="5" fill="#10b981"></rect>
       <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">6</text>
     </g>
     <!-- Toph -->
@@ -67,7 +67,7 @@
     <g transform="translate(0, 10)">
       <rect width="920" height="10" rx="5" fill="#252629" />
       <g clip-path="url(#cf-bar-clip)">
-        <rect x="0" y="0" width="6" height="10" fill="#ef4444" /><rect x="6" y="0" width="457" height="10" fill="#3b82f6" /><rect x="463" y="0" width="150" height="10" fill="#10b981" /><rect x="613" y="0" width="222" height="10" fill="#f59e0b" /><rect x="835" y="0" width="85" height="10" fill="#8b5cf6" />
+        <rect x="0" y="0" width="6" height="10" fill="#ef4444" /><rect x="6" y="0" width="460" height="10" fill="#3b82f6" /><rect x="466" y="0" width="149" height="10" fill="#10b981" /><rect x="615" y="0" width="221" height="10" fill="#f59e0b" /><rect x="836" y="0" width="84" height="10" fill="#8b5cf6" />
       </g>
     </g>
     <g transform="translate(0, 34)">
@@ -78,7 +78,7 @@
       </g>
       <g transform="translate(184, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#3b82f6" />
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 2: <tspan font-weight="700" fill="#f3f4f6">76</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 2: <tspan font-weight="700" fill="#f3f4f6">77</tspan></text>
       </g>
       <g transform="translate(368, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#10b981" />
