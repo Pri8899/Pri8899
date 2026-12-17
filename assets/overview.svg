@@ -60,7 +60,7 @@
         <rect width="112" height="24" rx="12" fill="#18191c" stroke="#2c2f36" stroke-width="1" />
         <circle cx="14" cy="12" r="3.2" fill="#10b981"><animate attributeName="r" values="2.8; 4.2; 2.8" dur="2.2s" repeatCount="indefinite" /></circle>
        <circle cx="14" cy="12" r="3.2" fill="none" stroke="#10b981" stroke-width="1.2"><animate attributeName="r" values="3.2; 9" dur="2.2s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.8; 0" dur="2.2s" repeatCount="indefinite" /></circle>
-        <text x="64" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f4f6">194 total</text>
+        <text x="64" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f4f6">195 total</text>
       </g>
     </g>
   </g>
@@ -84,7 +84,7 @@
           <animate attributeName="r" values="3.0; 4.5; 3.0" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>
           <animate attributeName="fill-opacity" values="0.85; 0.35; 0.85" dur="2.4s" begin="1.10s" repeatCount="indefinite"/>
         </circle>
-        <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">172</text>
+        <text x="920" y="10" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f4f6">173</text>
       </g>
     </g>
     <!-- LeetCode -->
@@ -154,7 +154,7 @@
         <rect width="920" height="10" rx="5" fill="#252629" />
         <g clip-path="url(#cs-ov-cf-clip)">
           <g clip-path="url(#cs-ov-cf-rev)">
-            <rect x="0" y="0" width="5" height="10" fill="#ef4444" /><rect x="5" y="0" width="444" height="10" fill="#3b82f6" /><rect x="449" y="0" width="160" height="10" fill="#10b981" /><rect x="609" y="0" width="230" height="10" fill="#f59e0b" /><rect x="839" y="0" width="81" height="10" fill="#8b5cf6" />
+            <rect x="0" y="0" width="5" height="10" fill="#ef4444" /><rect x="5" y="0" width="447" height="10" fill="#3b82f6" /><rect x="452" y="0" width="160" height="10" fill="#10b981" /><rect x="612" y="0" width="229" height="10" fill="#f59e0b" /><rect x="841" y="0" width="79" height="10" fill="#8b5cf6" />
           </g>
           
         <rect y="0" width="130" height="10" fill="#ffffff" fill-opacity="0.38">
@@ -172,7 +172,7 @@
       <g transform="translate(184, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#3b82f6">
         <animate attributeName="r" values="4.0; 5.0; 4.0" dur="2.45s" begin="0.15s" repeatCount="indefinite"/></circle>
-        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 2: <tspan font-weight="700" fill="#f3f4f6">83</tspan></text>
+        <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#a1a1aa">Div 2: <tspan font-weight="700" fill="#f3f4f6">84</tspan></text>
       </g>
       <g transform="translate(368, 0)">
         <circle cx="5" cy="5" r="4.5" fill="#10b981">
